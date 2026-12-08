@@ -30,7 +30,7 @@ A Python tool that detects diffraction peaks, calculates d-spacings, fits Gaussi
 ## Installation
 
 ```bash
-git clone https://github.com/AashrithaNarala/xrd-peak-analyzer
+git clone https://github.com/Aashritha-Narala/xrd-peak-analyzer.git
 cd xrd-peak-analyzer
 pip install numpy pandas matplotlib scipy
 python xrd_analyzer.py
